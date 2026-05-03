@@ -1,0 +1,2 @@
+# No external dependencies — standard library only
+# json, re, csv, datetime are all built into Python 3

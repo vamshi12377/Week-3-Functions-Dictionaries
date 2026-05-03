@@ -1,0 +1,26 @@
+{
+    "John Doe": {
+        "phone": "12345678900",
+        "email": "john@example.com",
+        "address": "123 Main Street",
+        "group": "Friends",
+        "created_at": "2025-01-15T10:30:00.000000",
+        "updated_at": "2025-01-15T10:30:00.000000"
+    },
+    "Jane Smith": {
+        "phone": "09876543210",
+        "email": "jane@work.com",
+        "address": "456 Oak Avenue",
+        "group": "Work",
+        "created_at": "2025-01-15T11:00:00.000000",
+        "updated_at": "2025-01-15T11:00:00.000000"
+    },
+    "Johnny Appleseed": {
+        "phone": "55512345678",
+        "email": "johnny@apple.com",
+        "address": "789 Orchard Road",
+        "group": "Family",
+        "created_at": "2025-01-15T11:30:00.000000",
+        "updated_at": "2025-01-15T11:30:00.000000"
+    }
+}
